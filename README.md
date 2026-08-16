@@ -26,3 +26,4 @@ The incorrect GitHub URL from the source résumé is intentionally not included.
 - Site content: `index.html`
 - Colours and layout: `styles.css`
 - Mobile menu and scroll effects: `script.js`
+- Profile photo: `headshot.jpg`

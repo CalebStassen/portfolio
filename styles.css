@@ -287,13 +287,17 @@ h1 em {
   box-shadow: 0 0 0 5px rgba(153, 213, 205, 0.12);
 }
 
-.profile-monogram {
-  margin: 48px 0 42px;
-  color: var(--accent-light);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(5rem, 9vw, 8rem);
-  line-height: 0.8;
-  letter-spacing: -0.1em;
+.profile-photo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 28px 0 30px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.22);
 }
 
 .profile-card dl {
