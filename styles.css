@@ -476,7 +476,7 @@ h1 em {
 
 .project-card {
   display: flex;
-  min-height: 590px;
+  min-height: 520px;
   padding: clamp(28px, 4vw, 46px);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: var(--radius);
@@ -488,6 +488,10 @@ h1 em {
 .project-featured {
   color: var(--ink);
   background: var(--teal);
+}
+
+.project-card:last-child {
+  grid-column: 1 / -1;
 }
 
 .project-index {
@@ -621,6 +625,10 @@ h1 em {
   grid-column: 1 / -1;
   color: white;
   background: var(--ink);
+}
+
+.award-card-wide {
+  grid-column: 1 / -1;
 }
 
 .award-year {
@@ -834,6 +842,10 @@ h1 em {
 
   .project-card {
     min-height: 520px;
+  }
+
+  .project-card:last-child {
+    grid-column: auto;
   }
 
   .education-meta {
