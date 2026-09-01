@@ -27,3 +27,5 @@ The incorrect GitHub URL from the source résumé is intentionally not included.
 - Colours and layout: `styles.css`
 - Mobile menu and scroll effects: `script.js`
 - Profile photo: `headshot.jpg`
+- DomesDay FEA image: `dome-fea.png`
+- DomesDay fabrication photo: `dome-machining.png`

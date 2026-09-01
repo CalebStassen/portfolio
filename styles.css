@@ -426,6 +426,18 @@ h1 em {
   font-weight: 750;
 }
 
+.company-link {
+  text-decoration-line: underline;
+  text-decoration-color: rgba(243, 111, 69, 0.45);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.company-link:hover,
+.company-link:focus-visible {
+  text-decoration-color: currentColor;
+}
+
 .role-number {
   color: rgba(16, 37, 53, 0.18);
   font-family: Georgia, "Times New Roman", serif;
@@ -490,7 +502,7 @@ h1 em {
   background: var(--teal);
 }
 
-.project-card:last-child {
+.project-wide {
   grid-column: 1 / -1;
 }
 
@@ -514,6 +526,27 @@ h1 em {
   font-weight: 850;
   letter-spacing: 0.1em;
   text-transform: uppercase;
+}
+
+.project-company {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 18px;
+  border-bottom: 1px solid currentColor;
+  color: var(--accent-light);
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.project-company:hover,
+.project-company:focus-visible {
+  color: white;
+}
+
+.project-featured .project-company {
+  color: rgba(16, 37, 53, 0.78);
 }
 
 .project-card h3 {
@@ -550,6 +583,40 @@ h1 em {
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 14px;
+  margin-top: 40px;
+}
+
+.project-figure {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  height: clamp(250px, 30vw, 360px);
+  object-fit: cover;
+}
+
+.project-figure-fea img {
+  background: #eef2f3;
+  object-fit: contain;
+}
+
+.project-figure figcaption {
+  padding: 12px 15px 14px;
+  color: #bdc9cf;
+  font-size: 0.78rem;
+  font-weight: 700;
 }
 
 .skills-section {
@@ -844,7 +911,7 @@ h1 em {
     min-height: 520px;
   }
 
-  .project-card:last-child {
+  .project-wide {
     grid-column: auto;
   }
 
@@ -946,6 +1013,14 @@ h1 em {
   .project-card {
     min-height: auto;
     gap: 46px;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .project-figure img {
+    height: auto;
   }
 
   .skill-card {
